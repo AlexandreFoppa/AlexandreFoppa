@@ -23,7 +23,9 @@ Atuo com TI em uma fábrica de alimentos congelados, apoiando rotinas operaciona
 
 - **MercadoVisível** — protótipo para pequenos supermercados transformarem ofertas em conteúdo estruturado para canais digitais.
 - **Todo List Java** — gerenciador de tarefas em Java com persistência em arquivo.
-- Demonstrações de automação de planilhas, estoque e relatórios SQL em preparação para portfólio freelance.
+- [Planilha Limpa em Python](https://github.com/AlexandreFoppa/planilha-limpa-python) — limpeza e padronização de CSVs de vendas/estoque.
+- [Modelo de Controle de Estoque](https://github.com/AlexandreFoppa/estoque-planilha-modelo) — planilha com lote, validade, estoque mínimo e dashboard.
+- [Relatórios SQL de Estoque e Vendas](https://github.com/AlexandreFoppa/sql-relatorios-estoque) — consultas para estoque crítico, validade, faturamento e giro.
 
 ## Contato
 
