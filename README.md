@@ -1,20 +1,31 @@
-# Olá, eu sou o Alexandre! 👋
+# Alexandre Foppa Ungaretti
 
-## Quem sou eu
-Estudante de Ciências da Computação na Uniritter, cursando desde 2025. Apaixonado por tecnologia e sempre buscando aprender coisas novas.
+Estudante de Ciência da Computação na UniRitter, em Porto Alegre, com foco em automação prática para pequenas empresas: planilhas, dados, estoque e tarefas repetitivas.
 
-## 🛠 Habilidades
-- **Linguagens:** Java, Python (em desenvolvimento), JavaScript
-- **Banco de Dados:** SQL Server
-- **Ferramentas:** Git, GitHub, Linux, Windows
+## O que eu faço
 
-## 📫 Como me encontrar
-- **Email:** xandifu@gmail.com
-- **GitHub:** [AlexandreFoppa](https://github.com/AlexandreFoppa)
-- **LinkedIn:** [Alexandre Foppa Ungaretti](https://www.linkedin.com/in/alexandre-foppa-ungaretti/)
+- Organizo e automatizo planilhas em Excel e Google Sheets.
+- Crio scripts simples em Python e Java para limpar dados, gerar relatórios e automatizar rotinas.
+- Trabalho com SQL para consultas, relatórios e organização de banco de dados.
+- Ajudo a transformar processos manuais de estoque/operação em controles simples e utilizáveis.
 
-## 💡 Em construção
-Este perfil está em constante evolução. Estou trabalhando em projetos para construir meu portfólio. Fique à vontade para explorar meus repositórios!
+## Experiência prática
 
----
-*Última atualização: 2026-03-16*
+Atuo com TI em uma fábrica de alimentos congelados, apoiando rotinas operacionais, estoque, código de barras e estudos de automação de ERP. Também estou em transição para estágio de TI na Justiça Federal/TRF4.
+
+## Tecnologias
+
+- **Linguagens:** Java, Python, SQL, JavaScript
+- **Dados e planilhas:** Excel, Google Sheets, CSV, SQL Server, SQLite
+- **Ferramentas:** Git, GitHub, Windows, Linux
+
+## Projetos em destaque
+
+- **MercadoVisível** — protótipo para pequenos supermercados transformarem ofertas em conteúdo estruturado para canais digitais.
+- **Todo List Java** — gerenciador de tarefas em Java com persistência em arquivo.
+- Demonstrações de automação de planilhas, estoque e relatórios SQL em preparação para portfólio freelance.
+
+## Contato
+
+- GitHub: [AlexandreFoppa](https://github.com/AlexandreFoppa)
+- LinkedIn: [Alexandre Foppa Ungaretti](https://www.linkedin.com/in/alexandre-foppa-ungaretti/)
